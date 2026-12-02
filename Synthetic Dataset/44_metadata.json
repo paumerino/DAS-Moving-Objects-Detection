@@ -1,0 +1,240 @@
+{
+  "format_version": 4,
+  "seed": 44,
+  "matrix_layout": "time_index, space_index",
+  "signal": {
+    "file": "44_signal.npy",
+    "shape": [
+      75000,
+      59
+    ],
+    "dtype": "float32"
+  },
+  "ground_truth": {
+    "file": "44_ground_truth.npy",
+    "shape": [
+      75000,
+      59
+    ],
+    "dtype": "int32",
+    "background_value": 0,
+    "vehicles": [
+      {
+        "vehicle_id": 0,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 1
+      },
+      {
+        "vehicle_id": 1,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 2
+      },
+      {
+        "vehicle_id": 2,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 2,
+        "marker_value": 3
+      },
+      {
+        "vehicle_id": 3,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 4
+      },
+      {
+        "vehicle_id": 4,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 5,
+        "marker_value": 5
+      },
+      {
+        "vehicle_id": 5,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 6
+      },
+      {
+        "vehicle_id": 6,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 2,
+        "marker_value": 7
+      },
+      {
+        "vehicle_id": 7,
+        "type": "tram",
+        "direction": 1,
+        "lane_number": 3,
+        "marker_value": 8
+      },
+      {
+        "vehicle_id": 8,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 5,
+        "marker_value": 9
+      },
+      {
+        "vehicle_id": 9,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 2,
+        "marker_value": 10
+      },
+      {
+        "vehicle_id": 10,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 1,
+        "marker_value": 11
+      },
+      {
+        "vehicle_id": 11,
+        "type": "tram",
+        "direction": 1,
+        "lane_number": 3,
+        "marker_value": 12
+      },
+      {
+        "vehicle_id": 12,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 5,
+        "marker_value": 13
+      },
+      {
+        "vehicle_id": 13,
+        "type": "tram",
+        "direction": 1,
+        "lane_number": 3,
+        "marker_value": 14
+      },
+      {
+        "vehicle_id": 14,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 15
+      },
+      {
+        "vehicle_id": 15,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 2,
+        "marker_value": 16
+      },
+      {
+        "vehicle_id": 16,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 17
+      },
+      {
+        "vehicle_id": 17,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 5,
+        "marker_value": 18
+      },
+      {
+        "vehicle_id": 18,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 2,
+        "marker_value": 19
+      },
+      {
+        "vehicle_id": 19,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 20
+      },
+      {
+        "vehicle_id": 20,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 21
+      },
+      {
+        "vehicle_id": 21,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 22
+      },
+      {
+        "vehicle_id": 22,
+        "type": "tram",
+        "direction": 1,
+        "lane_number": 3,
+        "marker_value": 23
+      },
+      {
+        "vehicle_id": 23,
+        "type": "tram",
+        "direction": -1,
+        "lane_number": 4,
+        "marker_value": 24
+      },
+      {
+        "vehicle_id": 24,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 25
+      },
+      {
+        "vehicle_id": 25,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 26
+      },
+      {
+        "vehicle_id": 26,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 27
+      },
+      {
+        "vehicle_id": 27,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 5,
+        "marker_value": 28
+      },
+      {
+        "vehicle_id": 28,
+        "type": "car",
+        "direction": 1,
+        "lane_number": 1,
+        "marker_value": 29
+      },
+      {
+        "vehicle_id": 29,
+        "type": "car",
+        "direction": -1,
+        "lane_number": 6,
+        "marker_value": 30
+      }
+    ]
+  },
+  "axes": {
+    "time_unit": "s",
+    "space_unit": "m",
+    "dt": 0.0016,
+    "dx": 5.106500953873407
+  }
+}

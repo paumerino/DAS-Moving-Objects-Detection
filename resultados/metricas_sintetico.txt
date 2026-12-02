@@ -1,0 +1,7 @@
+set 40: GT 21 | det 17 | TP 15 | precisión 0.88 | recall 0.71 | coches 7/13 | tranvías 7/7
+set 41: GT 18 | det 18 | TP 15 | precisión 0.83 | recall 0.83 | coches 8/10 | tranvías 5/5
+set 42: GT 19 | det 15 | TP 11 | precisión 0.73 | recall 0.58 | coches 4/12 | tranvías 7/7
+set 43: GT 23 | det 18 | TP 13 | precisión 0.72 | recall 0.57 | coches 4/13 | tranvías 7/7
+set 44: GT 29 | det 25 | TP 21 | precisión 0.84 | recall 0.72 | coches 10/17 | tranvías 11/12
+set 45: GT 20 | det 18 | TP 16 | precisión 0.89 | recall 0.80 | coches 7/11 | tranvías 8/8
+TOTAL: GT 130 | det 111 | TP 91 | precisión 0.82 | recall 0.70 | coches 40/76 | tranvías 45/46 | error medio de velocidad 2.5 %

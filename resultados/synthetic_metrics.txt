@@ -1,0 +1,6 @@
+set 40: GT 21 | det 17 | TP 15 | precision 0.88 | recall 0.71
+set 41: GT 18 | det 18 | TP 15 | precision 0.83 | recall 0.83
+set 42: GT 19 | det 15 | TP 11 | precision 0.73 | recall 0.58
+set 43: GT 23 | det 18 | TP 13 | precision 0.72 | recall 0.57
+set 44: GT 29 | det 25 | TP 21 | precision 0.84 | recall 0.72
+set 45: GT 20 | det 18 | TP 16 | precision 0.89 | recall 0.80
